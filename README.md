@@ -1,8 +1,5 @@
 # Smart Rover — Web Simulator
 
-> **VIT · School of Electronics Engineering (SENSE)**
-> Course Code: ECE3001 — Microcontroller and Its Applications
-
 A browser-based digital twin of the **Smart Rover** hardware project, simulating 3D LiDAR spatial mapping, ultrasonic obstacle detection, an ESP8266 data logger, and an 8-directional control interface — all running live in the browser at 60 fps.
 
 ---
