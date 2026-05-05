@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  -webkit-font-smoothing: antialiased;
+  background: #0a0e1a;
+  color: #e5e7eb;
+  overscroll-behavior: none;
+  user-select: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+canvas {
+  outline: none;
+  touch-action: none;
+}
+
+/* Scrollbars (data logger panel) */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0e1a;
+}
+::-webkit-scrollbar-thumb {
+  background: #374151;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #4b5563;
+}
+
+/* D-pad arrow tap-feedback */
+.dpad-btn {
+  transition: transform 80ms ease, filter 80ms ease;
+}
+.dpad-btn:active {
+  transform: scale(0.92);
+  filter: brightness(1.4);
+}
+
+/* Pulsing connection dot */
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+.pulse-dot {
+  animation: pulse-dot 1.6s ease-in-out infinite;
+}

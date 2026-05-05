@@ -1,0 +1,19 @@
+{
+  "app/page.tsx -> @/components/scene/Scene": {
+    "id": 275,
+    "files": [
+      "static/chunks/2c7bdfb3.049d65c60e61081b.js",
+      "static/chunks/d7fac873.95acf53f1a2b8588.js",
+      "static/chunks/695.46b1e4048e53c38d.js",
+      "static/chunks/275.2434b30dd84e10ce.js"
+    ]
+  },
+  "node_modules/.pnpm/@react-three+drei@10.7.7_@react-three+fiber@9.6.1_@types+react@19.2.14_react-dom@19.2.5_71478902a6ee902228038c567af922b7/node_modules/@react-three/drei/core/VideoTexture.js -> hls.js": {
+    "id": null,
+    "files": []
+  },
+  "node_modules/.pnpm/@react-three+drei@10.7.7_@react-three+fiber@9.6.1_@types+react@19.2.14_react-dom@19.2.5_71478902a6ee902228038c567af922b7/node_modules/@react-three/drei/web/FaceLandmarker.js -> @mediapipe/tasks-vision": {
+    "id": null,
+    "files": []
+  }
+}
