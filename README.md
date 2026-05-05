@@ -5,13 +5,6 @@
 
 A browser-based digital twin of the **Smart Rover** hardware project, simulating 3D LiDAR spatial mapping, ultrasonic obstacle detection, an ESP8266 data logger, and an 8-directional control interface — all running live in the browser at 60 fps.
 
-**Submitted by:**
-- Immanuel Varghuese Koshy (20BEC0315)
-- Sabyasachi Mohanty (20BEC0401)
-- Anshita Bala (20BEC0613)
-
-**Faculty in-charge:** Prof. S. Sundar
-
 ---
 
 ## Aim
@@ -271,6 +264,4 @@ The Smart Rover identifies obstacles using an ultrasonic sensor coupled with an 
 | [5] | Satish Kumar Ojha et al. — *Navigating a terrain using Raspberry-Pi and node MCU* | Base Station + Rover dual-system for unmanned planetary/space missions |
 
 ---
-
-*Vellore Institute of Technology · SENSE · ECE3001 · Microcontroller and Its Applications*
 # smart-rover
