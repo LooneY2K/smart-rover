@@ -4,12 +4,6 @@ A browser-based digital twin of the **Smart Rover** hardware project, simulating
 
 ---
 
-## Aim
-
-Develop an intelligent rover that detects obstacles along its path and sends the data back to the user. The user controls the movement of the rover based on the data received and navigates accordingly.
-
----
-
 ## Introduction
 
 Road accidents and hazardous environments pose serious risks to human life. This project demonstrates how a rover equipped with spatial sensing technology can operate in environments where human presence is unsafe or impractical. By incorporating 3D LiDAR into the system, the rover builds a real-time spatial map of its surroundings and relays obstacle data to an operator over Wi-Fi.
@@ -76,7 +70,6 @@ Activated by Arduino when an obstacle is detected within the configured detectio
  │  BUZZER  │
  └──────────┘
 ```
-*(Fig. 1 — Block diagram of the working of the Smart Rover)*
 
 ---
 
@@ -97,7 +90,6 @@ START
                                 └─► USER CONTROLS ROVER TO AVOID OBSTACLE
                                         └─► STOP
 ```
-*(Fig. 6 — Flowchart of the code)*
 
 ---
 
@@ -116,39 +108,6 @@ This repository is a full browser simulation of the paper's system. Every hardwa
 | Future scope: cost maps / A* | Auto-navigate mode — click a floor target, rover plans a path around obstacles |
 | Future scope: environment presets | Room, maze, open terrain, surveillance scenario |
 | CSV export | Download the data-logger table as a `.csv` file |
-
----
-
-## Getting Started
-
-### Prerequisites
-- Node.js ≥ 18
-- pnpm
-
-### Install
-
-```bash
-pnpm install
-```
-
-### Run (development)
-
-```bash
-pnpm dev
-```
-
-Opens at **http://localhost:3000**
-
-### Build for production
-
-```bash
-pnpm build
-pnpm start
-```
-
-### Deploy to Vercel
-
-Push to GitHub and connect the repo on [vercel.com](https://vercel.com) — Next.js is detected automatically, zero config required.
 
 ---
 
